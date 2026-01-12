@@ -1,0 +1,17 @@
+# Python
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+
+# Node (galti se agar ho)
+node_modules/
